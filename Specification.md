@@ -71,7 +71,7 @@ sec-fetch-site: cross-site
 user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/78.0.3904.108 Safari/537.36
 ```
 
-#### query
+#### request query
 ```
 contenttype: channel
 WeekDay: all
@@ -83,7 +83,32 @@ offset: 0
 limit: 20
 apikey: E5F3E0D30947AA5440556471321BB6D9
 credential: none
-
+device: pc
+drm: wm
+partner: pooq
+pooqzone: none
+region: kor
+targetage: auto
+```
+#### response header
+```
+access-control-allow-credentials: true
+access-control-allow-headers: X-Requested-With,content-type
+access-control-allow-methods: GET, POST, OPTIONS, PUT, PATCH, DELETE
+access-control-allow-origin: *
+cache-control: max-age=60
+content-length: 21146
+content-type: application/json; charset=utf-8
+date: Mon, 25 Nov 2019 12:40:15 GMT
+status: 200
+via: kong/0.11.2, 1.1 9b42bb5bc537e01223cfa720cd3f8d14.cloudfront.net (CloudFront)
+x-amz-cf-id: 15snxxi9o3FSxS6WlWypuJP7_3Vm4tjJShUD8fmjnh9PLqC1nO9BRg==
+x-amz-cf-pop: ICN55-C1
+x-cache: Miss from cloudfront
+x-kong-proxy-latency: 0
+x-kong-upstream-latency: 5
+x-pooq-api-explain: [cached]total 1.46, cache.get(api/band) 1.35
+```
 #### response
 ```
 {
@@ -142,11 +167,4 @@ credential: none
     ]
   }
 }
-```
-device: pc
-drm: wm
-partner: pooq
-pooqzone: none
-region: kor
-targetage: auto
 ```
